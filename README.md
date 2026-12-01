@@ -7,13 +7,13 @@ The project combines probabilistic modelling, computational statistics and Bayes
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <img src="assets/FIGURE_1_FILENAME"
-           alt="Description of the first figure"
+      <img src="assets/preview-1.png"
+           alt="MCMC trajectory over probability density contour"
            width="90%" />
     </td>
     <td align="center" width="50%">
-      <img src="assets/FIGURE_2_FILENAME"
-           alt="Description of the second figure"
+      <img src="assets/preview-2.png"
+           alt="Directed acyclic graph for Holt's linear model"
            width="90%" />
     </td>
   </tr>
