@@ -1,39 +1,116 @@
-# Bayesian Inference & Decision Theory Workflow
+# Bayesian Modelling, MCMC and Decision Theory
 
-Final project for the *Bayesian Modelling* course taught by Prof. Michael Höhle at the University of Greifswald (Summer Semester 2026). The complete mathematical derivation, diagnostics, and results are available in `hand-in.pdf`.
+A university project exploring Bayesian statistical methods through time-series forecasting, Markov chain Monte Carlo sampling and decision-making under uncertainty.
 
-> **Status:** Archived university project — cleaned up for reference (uploaded with permission of Prof. Michael Höhle).
+The project combines probabilistic modelling, computational statistics and Bayesian decision theory, with implementations in R and Stan.
 
-## Project Components
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/FIGURE_1_FILENAME"
+           alt="Description of the first figure"
+           width="90%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/FIGURE_2_FILENAME"
+           alt="Description of the second figure"
+           width="90%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <em>Caption describing the first figure</em>
+    </td>
+    <td align="center">
+      <em>Caption describing the second figure</em>
+    </td>
+  </tr>
+</table>
 
-1. **Bayesian Time-Series Forecasting (`Holt.stan`):** Implements Holt's linear trend model in Stan to analyze and forecast Global Mean Sea Level (GMSL) data.
-2. **Custom MCMC Sampling:** Implements and benchmarks a Markov Chain Monte Carlo sampler on a 2D Rosenbrock target distribution.
-3. **Bayesian Decision Theory:** Formulates posterior loss minimization and optimal decision rules under uncertainty.
+## Project Overview
 
-<p align="center">
-  <img src="assets/preview-1.png" alt="MCMC trajectory over probability density contours" width="45%" />
-    
-  <img src="assets/preview-2.png" alt="Directed acyclic graph for Holt's linear model" width="45%" />
-  <br />
-  <em><strong>Left:</strong> MCMC trajectory over probability density contours. <strong>Right:</strong> Directed acyclic graph (DAG) for Holt's linear model.</em>
-</p>
+The work is organised into three complementary components.
 
-## Repository Structure
+### 1. Bayesian Time-Series Forecasting
 
-- `hand-in.qmd` — Reproducible Quarto source document containing all R code, diagnostics, and narrative
-- `hand-in.pdf` — Compiled final write-up
-- `Holt.stan` — Stan model specification for Holt's linear trend model
-- `project.pdf` — Original project specification
+Application of Bayesian statistical modelling to sea-level time-series data.
 
-## Prerequisites
+- Implementation of a Bayesian version of Holt's linear trend model using Stan.
+- Bayesian parameter estimation and posterior inference.
+- Probabilistic forecasting and comparison with alternative forecasting approaches.
+- Investigation of uncertainty in future predictions.
 
-- **R:** 4.5.3+
-- **Quarto:** 1.9.38
-- **R Packages:** `cmdstanr` (0.9.0), `rstan` (2.32.7), `Rlgt` (0.2-3), `forecast` (9.0.2), `ggplot2` (4.0.3), `cubature` (2.1.4-1)
+### 2. Metropolis–Hastings Sampling
 
-## Getting Started
+Implementation and investigation of Markov chain Monte Carlo methods for sampling from complex probability distributions.
 
-1. Download the Global Mean Sea Level dataset from [CU Sea Level Research Group](https://sealevel.colorado.edu/) and save it as `data.txt` in the project root.
-2. Render the full analysis and report via Quarto:
-   ```bash
-   quarto render hand-in.qmd
+- Custom implementation of a Metropolis–Hastings sampler in R.
+- Multivariate proposal distributions and acceptance-rejection sampling.
+- Investigation of sampler behaviour on challenging target distributions, including a modified Rosenbrock distribution.
+- Analysis of sampling behaviour and limitations.
+
+### 3. Bayesian Decision Theory
+
+Application of Bayesian inference to decision-making under uncertainty.
+
+- Formulation of decision problems involving uncertain states and alternative actions.
+- Construction of loss functions and calculation of Bayes risks.
+- Comparison of decision strategies with and without additional information.
+- Use of Monte Carlo methods to approximate expected losses in larger decision problems.
+
+## Methods and Technologies
+
+**Statistical methods**
+- Bayesian inference
+- Markov chain Monte Carlo (MCMC)
+- Metropolis–Hastings sampling
+- Bayesian time-series modelling
+- Probabilistic forecasting
+- Bayesian decision theory
+- Monte Carlo integration
+
+**Programming and tools**
+- R
+- Stan
+- Quarto
+- LaTeX
+
+## Repository Contents
+
+The repository contains the original source documents, statistical model and submitted project materials.
+
+| File / Directory | Description |
+|---|---|
+| `assets/` | Figures and other resources used in the project documentation. |
+| `Holt.stan` | Stan implementation of the Bayesian forecasting model. |
+| `hand-in.qmd` | Quarto source document containing the project analysis. |
+| `hand-in.pdf` | Submitted project report. |
+| `project.pdf` | Additional project documentation. |
+
+## Reproducing the Analysis
+
+The original analysis was developed using R, Stan and Quarto.
+
+To explore or reproduce the work:
+
+1. Install R and the packages required by the original analysis.
+2. Install a compatible Stan interface and its dependencies.
+3. Clone this repository.
+4. Open `hand-in.qmd` in RStudio or another Quarto-compatible environment.
+5. Follow the document's code chunks to reproduce the individual analyses.
+
+The original source document contains the relevant implementation details, package dependencies and analysis workflow.
+
+## Project Documentation
+
+The complete analysis and methodology are documented in the submitted report.
+
+- **`hand-in.pdf`** — final project submission.
+- **`hand-in.qmd`** — original editable Quarto source.
+- **`project.pdf`** — supplementary project documentation.
+
+## Project Status
+
+This repository preserves the original work submitted as part of a university project.
+
+The submitted source documents, statistical implementations and results are retained in their original form. The README serves as an overview of the project and a guide to its contents. It does not represent a revised or extended version of the original analysis.
